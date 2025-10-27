@@ -1,0 +1,14 @@
+D:\Dev\Microsoft VS Code\Teste\HowOld\bin\Debug\net9.0\HowOld.exe
+D:\Dev\Microsoft VS Code\Teste\HowOld\bin\Debug\net9.0\HowOld.deps.json
+D:\Dev\Microsoft VS Code\Teste\HowOld\bin\Debug\net9.0\HowOld.runtimeconfig.json
+D:\Dev\Microsoft VS Code\Teste\HowOld\bin\Debug\net9.0\HowOld.dll
+D:\Dev\Microsoft VS Code\Teste\HowOld\bin\Debug\net9.0\HowOld.pdb
+D:\Dev\Microsoft VS Code\Teste\HowOld\obj\Debug\net9.0\HowOld.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dev\Microsoft VS Code\Teste\HowOld\obj\Debug\net9.0\HowOld.AssemblyInfoInputs.cache
+D:\Dev\Microsoft VS Code\Teste\HowOld\obj\Debug\net9.0\HowOld.AssemblyInfo.cs
+D:\Dev\Microsoft VS Code\Teste\HowOld\obj\Debug\net9.0\HowOld.csproj.CoreCompileInputs.cache
+D:\Dev\Microsoft VS Code\Teste\HowOld\obj\Debug\net9.0\HowOld.dll
+D:\Dev\Microsoft VS Code\Teste\HowOld\obj\Debug\net9.0\refint\HowOld.dll
+D:\Dev\Microsoft VS Code\Teste\HowOld\obj\Debug\net9.0\HowOld.pdb
+D:\Dev\Microsoft VS Code\Teste\HowOld\obj\Debug\net9.0\HowOld.genruntimeconfig.cache
+D:\Dev\Microsoft VS Code\Teste\HowOld\obj\Debug\net9.0\ref\HowOld.dll
